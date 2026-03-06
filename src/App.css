@@ -36,3 +36,181 @@
     transform: rotate(360deg);
   }
 }
+
+
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #eef2f7, #d9e4f5);
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+
+.header {
+  background: #1e293b;
+  color: white;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.header p {
+  margin-top: 8px;
+  opacity: 0.8;
+}
+
+/* MAIN */
+
+.main-content {
+  width: 900px;
+  margin: auto;
+  margin-top: 30px;
+  margin-bottom: 40px;
+}
+
+/* LISTA */
+
+.country-list h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.countries {
+  display: grid;
+  gap: 20px;
+}
+
+/* TARJETA EMPLEADO */
+
+.empleado-item {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.08);
+  transition: transform 0.2s;
+}
+
+.empleado-item:hover {
+  transform: translateY(-3px);
+}
+
+.empleado-info h3 {
+  margin: 0;
+  color: #1e293b;
+}
+
+.empleado-info p {
+  margin: 5px 0;
+  color: #555;
+}
+
+/* BOTONES */
+
+button {
+  border: none;
+  padding: 8px 14px;
+  margin: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.edit-btn {
+  background: #3b82f6;
+  color: white;
+}
+
+.edit-btn:hover {
+  background: #2563eb;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+/* FORMULARIO */
+
+.empleado-form {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.08);
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+/* ACCIONES FORM */
+
+.form-actions {
+  margin-top: 15px;
+}
+
+.form-actions button:first-child {
+  background: #10b981;
+  color: white;
+}
+
+.form-actions button:first-child:hover {
+  background: #059669;
+}
+
+/* ERROR */
+
+.error {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+/* FOOTER */
+
+.footer {
+  margin-top: auto;
+  background: #1e293b;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
